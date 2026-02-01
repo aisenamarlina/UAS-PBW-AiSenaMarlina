@@ -152,8 +152,7 @@ http://127.0.0.1:8000
 ```
 
 ---
-
-
+Link Database : https://drive.google.com/file/d/1qvzbTQOIot4oq2vy44ppGk_UALbM1AyV/view?usp=sharing
 ---
 
 ## 📸 Dokumentasi Aplikasi (Screenshots)
@@ -199,6 +198,9 @@ http://127.0.0.1:8000
 ---
 
 ### B. Antarmuka Admin
+### Dashboard Admin
+<img width="1366" height="620" alt="dashboard" src="https://github.com/user-attachments/assets/01acf3f2-77aa-41c0-a195-05e8c6f55d41" />
+
 
 #### Manajemen Produk
 
