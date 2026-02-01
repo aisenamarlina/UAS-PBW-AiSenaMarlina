@@ -195,6 +195,10 @@ Link Database : https://drive.google.com/file/d/1qvzbTQOIot4oq2vy44ppGk_UALbM1Ay
 
 <img width="732" height="413" alt="Detail Pesanan" src="https://github.com/user-attachments/assets/8b1020b1-6b2a-4ca1-9362-8b7b4f3d9e2b" />
 
+<img width="1352" height="613" alt="cek-resi" src="https://github.com/user-attachments/assets/c3f99fe7-d6d8-4e22-85e3-d199c01af099" />
+<img width="936" height="559" alt="pesan" src="https://github.com/user-attachments/assets/95ddb7d0-61e9-408c-93a0-b358ac890faf" />
+
+
 ---
 
 ### B. Antarmuka Admin
